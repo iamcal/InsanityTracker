@@ -237,7 +237,7 @@
 		$head = $list[0] ?? null;
 		$body = $list[1] ?? null;
 
-		$list = explode("\r\n\r\n", $info['request_header'], 2);
+		$list = explode("\r\n\r\n", $info['request_header'] ?? '', 2);
 		$head_out = $list[0] ?? null;
 		$body_out = $list[1] ?? null;
 
